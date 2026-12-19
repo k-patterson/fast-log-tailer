@@ -1,0 +1,11 @@
+# k-patterson local ignores (94b3af)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+.ruff_cache/
